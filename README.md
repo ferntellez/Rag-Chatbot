@@ -16,11 +16,35 @@ Visual Demonstration:
 
 <img width="1470" height="956" alt="UI:Results" src="https://github.com/user-attachments/assets/41fdb4aa-e3f3-4dac-bf3c-70a8d89c5759" />
 
-How to run the program:
+How to run the program locally:
 
-1. Git clone the repository (git clone https://github.com/ferntellez/Rag-Chatbot.git)
-2. Open the terminal on your computer & head to the directory where the repository is saved.
-2. Activate Python virtual environment (source venv/bin/activate) within that directory.
-3. Start the Flask server (PORT=8000 python app.py)
-4. Wait until Terminal shows `Running on http://127.0.0.1:8000`
-5. Head to any browser and open the chatbot at (http://localhost:8000) then upload a document and ask any question.
+You’ll need Git, Python 3.11, and a [Groq API key](https://console.groq.com/keys). The commands below are for macOS and Linux.
+
+1. Clone the repository and open the project directory.
+
+   ```bash
+   git clone https://github.com/ferntellez/Rag-Chatbot.git
+   cd Rag-Chatbot
+   ```
+
+2. Create a virtual environment and install the dependencies.
+
+   ```bash
+   python3.11 -m venv venv
+   source venv/bin/activate
+   python -m pip install -r requirements.txt
+   ```
+
+3. Create a file named `.env` in the project root, next to `app.py`. Replace the placeholder with your Groq API key.
+
+   ```.env
+   GROQ_API_KEY=your_groq_api_key_here
+   ```
+
+4. Start the Flask server.
+
+   ```bash
+   PORT=8000 python app.py
+   ```
+
+5. Open [http://localhost:8000](http://localhost:8000). Upload a PDF with selectable text, a `.txt` file, or a Markdown file. Wait for the upload confirmation, then ask a question the document answers.
