@@ -4,7 +4,7 @@ A full-stack retrieval-augmented generation (RAG) chatbot that lets you upload d
 
 How it works:
 
-1. Upload a PDF or TXT file through the web UI
+1. Upload PDF,TXT, or MD files through the web UI
 
 2. Documents are chunked, embedded, and stored in ChromaDB
 
@@ -12,9 +12,9 @@ How it works:
 
 Visual Demonstration:
 
-<img width="855" height="187" alt="Startup" src="https://github.com/user-attachments/assets/2000ab48-a1cb-42da-9336-df510454813c" />
-
 <img width="1470" height="956" alt="UI:Results" src="https://github.com/user-attachments/assets/41fdb4aa-e3f3-4dac-bf3c-70a8d89c5759" />
+
+<img width="855" height="187" alt="Startup" src="https://github.com/user-attachments/assets/2000ab48-a1cb-42da-9336-df510454813c" />
 
 How to run the program locally:
 
@@ -48,3 +48,12 @@ You’ll need Git, Python 3.11, and a [Groq API key](https://console.groq.com/ke
    ```
 
 5. Open [http://localhost:8000](http://localhost:8000). Upload a PDF with selectable text, a `.txt` file, or a Markdown file. Wait for the upload confirmation, then ask a question the document answers.
+
+6. **Try a cybersecurity question.** Upload `sample.txt`, which contains this
+   example policy: “Employees must report suspected phishing emails to the
+   security team within one hour of discovery.”
+
+   Ask **How soon must employees report a suspected phishing email?**
+
+   The answer should say **within one hour of discovery** and list
+   `sample.txt` under **Sources**.
