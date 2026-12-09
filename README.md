@@ -49,9 +49,8 @@ You’ll need Git, Python 3.11, and a [Groq API key](https://console.groq.com/ke
 
 5. Open [http://localhost:8000](http://localhost:8000). Upload a PDF with selectable text, a `.txt` file, or a Markdown file. Wait for the upload confirmation, then ask a question the document answers.
 
-6. **Try a cybersecurity question.** Upload `sample.txt`, which contains this
-   example policy: “Employees must report suspected phishing emails to the
-   security team within one hour of discovery.”
+6. **Try a cybersecurity question.** Download [sample.txt](./sample.txt)
+   and upload it to the chatbot.
 
    Ask **How soon must employees report a suspected phishing email?**
 
