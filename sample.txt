@@ -1,0 +1,3 @@
+Example Security Policy
+
+Employees must report suspected phishing emails to the security team within one hour of discovery.
